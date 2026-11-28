@@ -76,22 +76,20 @@ const whatsappTexts = {
   pt: {
     diagnosis: "Olá, gostaria de solicitar um diagnóstico gratuito para a minha empresa.",
     expert: "Olá, gostaria de falar com um especialista da Proxmeru sobre as necessidades tecnológicas da minha empresa.",
-    "solution-1": "Olá, tenho interesse na solução de Software & SaaS da Proxmeru e gostaria de receber mais informações.",
-    "solution-2": "Olá, tenho interesse na solução de Cloud & Infraestrutura da Proxmeru e gostaria de falar com um especialista.",
-    "solution-3": "Olá, tenho interesse na solução de Hiperautomação & Analytics da Proxmeru e gostaria de saber como automatizar os processos da minha empresa.",
-    "solution-4": "Olá, tenho interesse na solução de Segurança de Dados da Proxmeru e gostaria de solicitar uma auditoria de segurança.",
-    "solution-5": "Olá, tenho interesse na solução de Presença Digital da Proxmeru e gostaria de saber como fazer crescer a minha empresa online.",
-    "solution-6": "Olá, tenho interesse na Formação Tecnológica da Proxmeru e gostaria de saber mais sobre a capacitação para a minha equipa."
+    "solution-1": "Olá, tenho interesse em conhecer o módulo Gestão Comercial e Faturação do Coryntel Software.",
+    "solution-2": "Olá, tenho interesse em conhecer o módulo Ponto de Venda (POS) do Coryntel Software.",
+    "solution-3": "Olá, tenho interesse em conhecer o módulo Tesouraria e Finanças do Coryntel Software.",
+    "solution-4": "Olá, tenho interesse em conhecer o módulo Restauração Inteligente do Coryntel Software.",
+    "solution-5": "Olá, tenho interesse em conhecer o módulo Automação do Coryntel Software."
   },
   en: {
     diagnosis: "Hello, I would like to request a free assessment for my company.",
     expert: "Hello, I would like to talk to a Proxmeru specialist about my company's technology needs.",
-    "solution-1": "Hello, I am interested in Proxmeru's Software & SaaS solution and would like to receive more information.",
-    "solution-2": "Hello, I am interested in Proxmeru's Cloud & Infrastructure solution and would like to talk to a specialist.",
-    "solution-3": "Hello, I am interested in Proxmeru's Hyperautomation & Analytics solution and would like to know how to automate my company's processes.",
-    "solution-4": "Hello, I am interested in Proxmeru's Data Security solution and would like to request a security audit.",
-    "solution-5": "Hello, I am interested in Proxmeru's Digital Presence solution and would like to know how to grow my company online.",
-    "solution-6": "Hello, I am interested in Proxmeru's Technology Training and would like to know more about training for my team."
+    "solution-1": "Hello, I am interested in learning more about the Commercial Management & Invoicing module of Coryntel Software.",
+    "solution-2": "Hello, I am interested in learning more about the Point of Sale (POS) module of Coryntel Software.",
+    "solution-3": "Hello, I am interested in learning more about the Treasury & Finance module of Coryntel Software.",
+    "solution-4": "Hello, I am interested in learning more about the Smart Hospitality module of Coryntel Software.",
+    "solution-5": "Hello, I am interested in learning more about the Automation module of Coryntel Software."
   }
 };
 
