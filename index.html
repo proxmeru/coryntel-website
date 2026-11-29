@@ -22,10 +22,10 @@
         <img src="assets/img/logo.png" alt="Proxmeru" />
       </a>
       <ul class="nav-links">
-        <li><a href="#" data-i18n="nav.funcionalidades">Recursos</a></li>
-        <li><a href="#" data-i18n="nav.solutions">Soluções</a></li>
-        <li><a href="#" data-i18n="nav.modulos">Planos</a></li>
-        <li><a href="#" data-i18n="nav.como-funciona">Contacto</a></li>
+        <li><a href="#solutions" data-i18n="nav.funcionalidades">Recursos</a></li>
+        <li><a href="#solucoes" data-i18n="nav.solutions">Soluções</a></li>
+        <li><a href="#planos" data-i18n="nav.modulos">Planos</a></li>
+        <li><a href="#contact" data-i18n="nav.como-funciona">Contacto</a></li>
       </ul>
       <div class="nav-right">
         <a href="https://coryntel.proxmeru.com" class="nav-cta" target="_blank" rel="noopener noreferrer" data-i18n="nav.coryntel">Agendar Demonstração</a>
@@ -355,47 +355,157 @@
   <!-- PLANOS -->
   <section id="planos">
     <div class="container">
-      <div class="section-label" data-i18n="planos.label">Planos &amp; Licenciamento</div>
+      <div class="section-label" data-i18n="planos.label">Planos</div>
       <div class="section-heading">
         <h2 data-i18n="planos.h2">Planos que Acompanham <span class="gradient-text">a Escala da Empresa</span></h2>
-        <p data-i18n="planos.sub">Subscreva um plano completo ou personalize a sua licença com módulos isolados (Gestão, Faturação, Tesouraria, Restauração, Garçom, Cozinha e Automação) e Add-ons de utilizadores ou postos adicionais.</p>
+        <p data-i18n="planos.sub">Escolha a estrutura ideal para a sua operação. Expanda utilizadores, postos ativos ou adicione módulos isolados a qualquer momento.</p>
+        <div class="billing-pill" data-i18n="planos.pill">Subscrição Mensal ou Anual</div>
       </div>
 
-      <div class="stack-grid">
-        <div class="stack-card">
-          <div class="stack-card-heading">
-            <div class="stack-icon">◈</div>
+      <div class="pricing-grid">
+        <!-- Plano 1 -->
+        <div class="pricing-card">
+          <div class="pricing-header">
             <h3 data-i18n="planos.1.title">Plano Essencial</h3>
+            <p class="pricing-desc" data-i18n="planos.1.desc">Frente de caixa POS e faturação certificada para retalho e serviços</p>
           </div>
-          <p data-i18n="planos.1.desc">Ideal para operações em início de estruturação que necessitam de faturação certificada pela AT e controlo comercial diário com rigor.</p>
-          <div class="stack-tag" data-i18n="planos.1.tag">Gestão · Faturação AT</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> <span data-i18n="planos.1.capacity">1 Utilizador · 1 Posto</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.1.m1">Ponto de Venda (POS)</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.1.m2">Faturação Certificada AT</span></li>
+          </ul>
+          <a href="#contacto" class="pricing-btn pricing-btn-outline" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
         </div>
 
-        <div class="stack-card">
-          <div class="stack-card-heading">
-            <div class="stack-icon">⚡</div>
+        <!-- Plano 2 (Destaque) -->
+        <div class="pricing-card pricing-featured">
+          <div class="pricing-badge" data-i18n="planos.badge">Mais Escolhido</div>
+          <div class="pricing-header">
             <h3 data-i18n="planos.2.title">Plano Profissional</h3>
+            <p class="pricing-desc" data-i18n="planos.2.desc">Gestão comercial completa de stocks, compras, vendas e caixa POS</p>
           </div>
-          <p data-i18n="planos.2.desc">Pensado para empresas em crescimento que exigem controlo financeiro completo, frente de loja ágil e gestão rigorosa de tesouraria.</p>
-          <div class="stack-tag" data-i18n="planos.2.tag">Comercial · POS · Tesouraria</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> <span data-i18n="planos.2.capacity">2 Utilizadores · 1 Posto</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.2.m1">Ponto de Venda (POS)</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.2.m2">Faturação Certificada AT</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.2.m3">Gestão e Stocks</span></li>
+          </ul>
+          <a href="#contacto" class="pricing-btn pricing-btn-primary" data-i18n="planos.btn.demo">Agendar Demonstração</a>
         </div>
 
-        <div class="stack-card">
-          <div class="stack-card-heading">
-            <div class="stack-icon">⬡</div>
+        <!-- Plano 3 -->
+        <div class="pricing-card">
+          <div class="pricing-header">
             <h3 data-i18n="planos.3.title">Plano Avançado</h3>
+            <p class="pricing-desc" data-i18n="planos.3.desc">Gestão multi-posto para retalho ou restauração com garçom e cozinha</p>
           </div>
-          <p data-i18n="planos.3.desc">Solução completa para operações multi-setor, incluindo restauração integrada, pedidos móveis, monitor de cozinha e automação interna.</p>
-          <div class="stack-tag" data-i18n="planos.3.tag">Restauração · Cozinha · Automação</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> <span data-i18n="planos.3.capacity">3 Utilizadores · 3 Postos</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.3.m1">Ponto de Venda (POS)</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.3.m2">Faturação Certificada AT</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.3.m3">Gestão e Stocks</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.3.m4">Restauração Completa</span></li>
+          </ul>
+          <a href="#contacto" class="pricing-btn pricing-btn-outline" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
         </div>
 
-        <div class="stack-card">
-          <div class="stack-card-heading">
-            <div class="stack-icon">☁</div>
+        <!-- Plano 4 -->
+        <div class="pricing-card">
+          <div class="pricing-header">
             <h3 data-i18n="planos.4.title">Plano Corporativo</h3>
+            <p class="pricing-desc" data-i18n="planos.4.desc">Solução empresarial integral com tesouraria, automação e multi-posto</p>
           </div>
-          <p data-i18n="planos.4.desc">Arquitetura dedicada para grandes empresas e grupos com alta volumetria, múltiplos postos ativos, equipas extensas e suporte prioritário.</p>
-          <div class="stack-tag" data-i18n="planos.4.tag">Multi-Posto · +Utilizadores · Sob Medida</div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> <span data-i18n="planos.4.capacity">6 Utilizadores · 4 Postos</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.4.m1">Ponto de Venda (POS)</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.4.m2">Faturação Certificada AT</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.4.m3">Gestão e Stocks</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.4.m4">Restauração Completa</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.4.m5">Tesouraria</span></li>
+            <li><span class="check">✓</span> <span data-i18n="planos.4.m6">Automação</span></li>
+          </ul>
+          <a href="#contacto" class="pricing-btn pricing-btn-outline" data-i18n="planos.btn.consultant">Falar com Consultor</a>
+        </div>
+      </div>
+
+      <div class="modular-divider"></div>
+
+      <div class="modular-section">
+        <div class="modular-header">
+          <h3 data-i18n="modular.title">Prefere uma Configuração Sob Medida?</h3>
+          <p data-i18n="modular.sub">Subscreva funcionalidades à medida ou expanda utilizadores e postos ativos a qualquer momento.</p>
+        </div>
+
+        <div class="modular-box">
+          <div class="modular-two-cols">
+            <!-- Linha 1: POS (Esq) | Gestão (Dir) -->
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m1.title">POS</strong>
+                <span data-i18n="modular.m1.desc">Ponto de venda rápido para lojas, retalho e atendimento ao balcão com faturação AT.</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m2.title">Gestão</strong>
+                <span data-i18n="modular.m2.desc">Gestão comercial de vendas, compras, stocks, inventário e faturação certificada pela AT.</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <!-- Linha 2: Restauração (Esq) | Automação (Dir) -->
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m3.title">Restauração</strong>
+                <span data-i18n="modular.m3.desc">Gestão de mesas, salão e comandas para restaurantes, cafés e take-aways.</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m7.title">Automação</strong>
+                <span data-i18n="modular.m7.desc">Criação de formulários digitais internos e fluxos de solicitações com histórico.</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <!-- Linha 3: Cozinha (Esq) | Tesouraria (Dir) -->
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m5.title">Cozinha</strong>
+                <span data-i18n="modular.m5.desc">Ecrã de cozinha para visualização e controlo de preparação de pedidos (Requer Restauração).</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m6.title">Tesouraria</strong>
+                <span data-i18n="modular.m6.desc">Controlo rigoroso de caixa, contas bancárias, pagamentos e fluxos financeiros.</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <!-- Linha 4: Garçom (Esq) | Utilizador e Posto Adicional (Dir) -->
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m4.title">Garçom</strong>
+                <span data-i18n="modular.m4.desc">Aplicação móvel para lançamento de pedidos pelo garçom em tempo real (Requer Restauração).</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="planos.btn.proposal">Solicitar Proposta</a>
+            </div>
+
+            <div class="modular-row">
+              <div class="modular-info">
+                <strong data-i18n="modular.m8.title">Utilizador e Posto Adicional</strong>
+                <span data-i18n="modular.m8.desc">Credenciais de acesso extra e terminais adicionais para acompanhar o crescimento da equipa.</span>
+              </div>
+              <a href="#contacto" class="modular-row-btn" data-i18n="modular.btn.expansion">Solicitar Expansão</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -406,34 +516,34 @@
     <div class="container faq-container">
       <div class="faq-left">
         <div class="section-label" data-i18n="faq.label">FAQ</div>
-        <h2 data-i18n="faq.h2">Perguntas<br />Frequentes</h2>
-        <p data-i18n="faq.sub">Tudo o que precisa de saber antes de modernizar a sua empresa.</p>
-        <a href="#contact" class="btn-primary" data-i18n="faq.cta" style="margin-top:2rem;display:inline-block;">Falar Connosco →</a>
+        <h2 data-i18n="faq.h2">Perguntas<br>Frequentes</h2>
+        <p data-i18n="faq.sub">Esclarecimentos essenciais sobre conformidade, arquitetura e licenciamento do Coryntel Software.</p>
+        <a href="#contacto" class="btn-primary" data-i18n="faq.cta" style="margin-top:2rem;display:inline-block;">Falar Connosco →</a>
       </div>
       <div class="faq-right">
-        <details class="faq-item" open>
-          <summary data-i18n="faq.q1">As soluções desenvolvidas são personalizadas?</summary>
-          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a1">Sim. Toda a nossa engenharia é desenvolvida à medida, com código limpo e arquiteturas escaláveis alinhadas com as necessidades de cada empresa.</p></div></div>
+        <details class="faq-item" open="">
+          <summary data-i18n="faq.q1">O Coryntel Software cumpre as exigências fiscais da Autoridade Tributária?</summary>
+          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a1">Sim. Toda a emissão documental — incluindo faturas, recibos, guias e notas de crédito — segue rigorosamente as normas da Autoridade Tributária, com exportação nativa de ficheiros SAF-T para auditoria e contabilidade.</p></div></div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q2">As soluções de infraestrutura operam em Cloud?</summary>
-          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a2">Sim. Trabalhamos com AWS e Google Cloud, garantindo ambientes resilientes, escaláveis e com uptime de 99.9%.</p></div></div>
+          <summary data-i18n="faq.q2">Como funciona o modelo de contratação e ativação corporativa?</summary>
+          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a2">O licenciamento é estruturado sob proposta comercial em regime mensal ou anual. Após validação da configuração pretendida, a Proxmeru Tecnologia emite a fatura oficial e efetua a ativação imediata do ambiente da empresa.</p></div></div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q3">A Proxmeru disponibiliza suporte técnico contínuo?</summary>
-          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a3">Sim. Oferecemos monitorização 24/7 e suporte técnico dedicado para todos os sistemas e infraestruturas que gerimos.</p></div></div>
+          <summary data-i18n="faq.q3">É possível escalar utilizadores, postos ou funcionalidades após a implantação?</summary>
+          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a3">Sim. A arquitetura do Coryntel Software permite contratar planos completos ou funcionalidades específicas sob medida, adicionando novos utilizadores e postos ativos à medida que a operação expande.</p></div></div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q4">Como funciona a Hiperautomação e Analytics?</summary>
-          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a4">Mapeamos os processos da sua empresa, identificamos oportunidades e implementamos RPA e IA que reduzem custos operacionais em até 85%.</p></div></div>
+          <summary data-i18n="faq.q4">O sistema suporta operações simultâneas em múltiplas lojas ou terminais?</summary>
+          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a4">Sim. A plataforma opera na cloud com sincronização centralizada em tempo real, permitindo gerir múltiplos pontos de venda, armazéns, terminais de atendimento e áreas de produção num único painel consolidado.</p></div></div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q5">As soluções garantem conformidade com RGPD e LGPD?</summary>
-          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a5">Sim. Todas as soluções são desenvolvidas em conformidade com RGPD, LGPD e Lei n.º 4/2023.</p></div></div>
+          <summary data-i18n="faq.q5">Como é garantida a segurança e o controlo de acessos dos colaboradores?</summary>
+          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a5">O sistema dispõe de controlo granular de permissões por perfil de utilizador, encriptação de dados, registos de histórico operacional e cópias de segurança automáticas para assegurar a integridade da informação.</p></div></div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q6">Que tipo de formação tecnológica é entregue?</summary>
-          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a6">Formações práticas em ferramentas cloud, automação e sistemas empresariais, adaptadas ao nível e contexto de cada equipa.</p></div></div>
+          <summary data-i18n="faq.q6">A Proxmeru Tecnologia assegura implantação, formação e suporte técnico?</summary>
+          <div class="faq-answer"><div class="faq-answer-inner"><p data-i18n="faq.a6">Sim. A nossa equipa acompanha a parametrização inicial do sistema, realiza a capacitação operacional dos utilizadores e presta suporte técnico contínuo para garantir a continuidade do negócio.</p></div></div>
         </details>
       </div>
     </div>
@@ -496,6 +606,7 @@
 
   <!-- CONTACT -->
   <section id="contact">
+    <div id="contacto"></div>
     <div class="container contact-container">
       <div class="contact-left">
         <div class="section-label" data-i18n="contact.label">Contacto</div>
