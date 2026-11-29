@@ -36,8 +36,8 @@ const t = {
     "solucoes.4.title": "Logística",
     "solucoes.4.desc": "Faça a gestão rigorosa de encomendas, fornecedores, guias de transporte e movimentos financeiros com total rastreabilidade e segurança.",
     "solucoes.4.tag": "Armazéns · Logística",
-    "stack.label": "Infraestrutura", "stack.h2": "A Engenharia por <span class='gradient-text'>Trás de Cada Solução</span>",
-    "stack.sub": "Tecnologias de referência mundial, combinadas com arquiteturas de elite para garantir performance, segurança e escala.",
+    "planos.label": "Planos &amp; Licenciamento", "planos.h2": "Planos que Acompanham <span class='gradient-text'>a Escala da Empresa</span>",
+    "planos.sub": "Subscreva um plano completo ou personalize a sua licença com módulos isolados (Gestão, Faturação, Tesouraria, Restauração, Garçom, Cozinha e Automação) e Add-ons de utilizadores ou postos adicionais.",
     "faq.label": "FAQ", "faq.h2": "Perguntas<br>Frequentes",
     "faq.sub": "Tudo o que precisa de saber antes de modernizar a sua empresa.",
     "faq.cta": "Falar Connosco →",
@@ -213,10 +213,10 @@ const t = {
     "mockup.row2.label": "Tesouraria &amp; Compras · Conciliação Bancária", "mockup.row2.badge": "Sincronizado",
     "mockup.row3.label": "Ponto de Venda (POS) &amp; Restauração", "mockup.row3.badge": "Operacional",
     "mockup.row4.label": "Automação &amp; Regras de Negócio", "mockup.row4.badge": "Ativo",
-    "stack.1.title": "Cloud & DevOps", "stack.1.desc": "Infraestruturas resilientes na AWS. Ambientes isolados com tolerância a falhas e Uptime de 99.9%.", "stack.1.tag": "Alta Disponibilidade",
-    "stack.2.title": "Backend", "stack.2.desc": "Sistemas em Node.js e Python otimizados para alta concorrência, estabilidade e integrações corporativas complexas.", "stack.2.tag": "Arquitetura de Dados",
-    "stack.3.title": "Interfaces de Elite", "stack.3.desc": "Aplicações SPA e SSR com React e Next.js. Desempenho maximizado e experiências que convertem.", "stack.3.tag": "UX & Performance",
-    "stack.4.title": "Security", "stack.4.desc": "Bases de dados encriptadas end-to-end. Código auditável em conformidade com RGPD, LGPD e Lei n.º 4/2023.", "stack.4.tag": "Conformidade Legal"
+    "planos.1.title": "Plano Essencial", "planos.1.desc": "Ideal para operações em início de estruturação que necessitam de faturação certificada pela AT e controlo comercial diário com rigor.", "planos.1.tag": "Gestão · Faturação AT",
+    "planos.2.title": "Plano Profissional", "planos.2.desc": "Pensado para empresas em crescimento que exigem controlo financeiro completo, frente de loja ágil e gestão rigorosa de tesouraria.", "planos.2.tag": "Comercial · POS · Tesouraria",
+    "planos.3.title": "Plano Avançado", "planos.3.desc": "Solução completa para operações multi-setor, incluindo restauração integrada, pedidos móveis, monitor de cozinha e automação interna.", "planos.3.tag": "Restauração · Cozinha · Automação",
+    "planos.4.title": "Plano Corporativo", "planos.4.desc": "Arquitetura dedicada para grandes empresas e grupos com alta volumetria, múltiplos postos ativos, equipas extensas e suporte prioritário.", "planos.4.tag": "Multi-Posto · +Utilizadores · Sob Medida"
   },
   en: {
     "nav.home": "Home", "nav.solutions": "Solutions", "nav.insights": "Insights",
@@ -255,8 +255,8 @@ const t = {
     "solucoes.4.title": "Logistics",
     "solucoes.4.desc": "Rigorous management of purchase orders, suppliers, delivery notes, and financial transactions with full traceability and security.",
     "solucoes.4.tag": "Warehouses · Logistics",
-    "stack.label": "Infrastructure", "stack.h2": "The Engineering Behind <span class='gradient-text'>Every Solution</span>",
-    "stack.sub": "World-class technologies combined with elite architectures to ensure performance, security and scale.",
+    "planos.label": "Plans &amp; Licensing", "planos.h2": "Plans That Scale <span class='gradient-text'>With Your Business</span>",
+    "planos.sub": "Subscribe to a full plan or customize your license with standalone modules (Management, Invoicing, Treasury, Hospitality, Waiter, Kitchen, and Automation) and Add-ons for extra users or terminals.",
     "faq.label": "FAQ", "faq.h2": "Frequently Asked<br>Questions",
     "faq.sub": "Everything you need to know before modernizing your company.",
     "faq.cta": "Talk to Us →",
@@ -432,10 +432,10 @@ const t = {
     "mockup.row2.label": "Treasury &amp; Purchasing · Bank Reconciliation", "mockup.row2.badge": "Synced",
     "mockup.row3.label": "Point of Sale (POS) &amp; Hospitality", "mockup.row3.badge": "Operational",
     "mockup.row4.label": "Automation &amp; Business Rules", "mockup.row4.badge": "Active",
-    "stack.1.title": "Cloud & DevOps", "stack.1.desc": "Resilient AWS infrastructures. Isolated environments with fault tolerance and 99.9% Uptime.", "stack.1.tag": "High Availability",
-    "stack.2.title": "Backend", "stack.2.desc": "Node.js and Python systems optimized for high concurrency, stability and complex enterprise integrations.", "stack.2.tag": "Data Architecture",
-    "stack.3.title": "Elite Interfaces", "stack.3.desc": "SPA and SSR applications with React and Next.js. Maximized performance and experiences that convert.", "stack.3.tag": "UX & Performance",
-    "stack.4.title": "Security", "stack.4.desc": "End-to-end encrypted databases. Auditable code compliant with GDPR, LGPD and Law No. 4/2023.", "stack.4.tag": "Legal Compliance"
+    "planos.1.title": "Essential Plan", "planos.1.desc": "Ideal for early-stage operations needing AT-certified invoicing and rigorous day-to-day commercial control.", "planos.1.tag": "Management · AT Invoicing",
+    "planos.2.title": "Professional Plan", "planos.2.desc": "Built for growing companies requiring full financial control, agile point-of-sale checkout, and rigorous treasury management.", "planos.2.tag": "Commercial · POS · Treasury",
+    "planos.3.title": "Advanced Plan", "planos.3.desc": "Complete solution for multi-sector operations, including integrated hospitality, mobile ordering, kitchen display, and internal automation.", "planos.3.tag": "Hospitality · Kitchen · Automation",
+    "planos.4.title": "Enterprise Plan", "planos.4.desc": "Dedicated architecture for large companies and groups with high transaction volume, multiple active terminals, large teams, and priority support.", "planos.4.tag": "Multi-Terminal · +Users · Custom"
   }
 };
 

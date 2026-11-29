@@ -638,13 +638,13 @@ header {
 }
 
 #solucoes > .container,
-#stack > .container,
+#planos > .container,
 #insights > .container {
   text-align: center;
 }
 
 #solucoes .section-heading,
-#stack .section-heading,
+#planos .section-heading,
 #insights .section-heading {
   grid-template-columns: 1fr;
   justify-items: center;
@@ -653,7 +653,7 @@ header {
 }
 
 #solucoes .section-heading p,
-#stack .section-heading p,
+#planos .section-heading p,
 #insights .section-heading p {
   max-width: 720px;
 }
@@ -684,8 +684,8 @@ header {
   letter-spacing: 0.02em;
 }
 
-/* TECH STACK */
-#stack {
+/* PLANOS */
+#planos {
   padding: 4rem 0;
   border-bottom: 1px solid var(--border);
 }
