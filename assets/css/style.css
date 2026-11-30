@@ -410,6 +410,7 @@ header {
 @media (max-width: 600px) {
   #hero { padding: 110px 1.25rem 0; }
   .hero-left, .hero-right { min-width: 0; }
+  .hero-ctas .btn-primary, .hero-ctas .btn-ghost { width: 100%; }
   .hero-tag {
     width: fit-content;
     max-width: 100%;
