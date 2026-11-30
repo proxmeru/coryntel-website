@@ -1532,6 +1532,8 @@ header {
   text-transform: uppercase;
 }
 
+.mockup-mobile-label { display: none; }
+
 .mockup-body { padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
 
 .mockup-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 0.75rem; }
@@ -1686,6 +1688,10 @@ header {
 @media (max-width: 600px) {
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .mockup-window, .mockup-window:hover { transform: none; }
+  .mockup-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mockup-stat-terminals,
+  .mockup-desktop-label { display: none; }
+  .mockup-mobile-label { display: inline; }
 }
 
 /* HERO STATS BAR */

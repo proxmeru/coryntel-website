@@ -107,7 +107,7 @@
                 <div class="mockup-stat-label" data-i18n="mockup.compliance">Conformidade AT</div>
                 <div class="mockup-stat-value" data-i18n="mockup.complianceValue" style="color:var(--green)">100<span>%</span></div>
               </div>
-              <div class="mockup-stat">
+              <div class="mockup-stat mockup-stat-terminals">
                 <div class="mockup-stat-label" data-i18n="mockup.terminals">Postos Ativos</div>
                 <div class="mockup-stat-value" data-i18n="mockup.terminalsValue" style="color:var(--blue)">24<span>/24</span></div>
               </div>
@@ -118,7 +118,8 @@
             </div>
             <div class="mockup-chart">
               <div class="mockup-chart-header">
-                <span data-i18n="mockup.perf">↗ Fluxo Operacional &amp; Faturação Consolidada</span>
+                <span class="mockup-desktop-label" data-i18n="mockup.perf">↗ Fluxo Operacional &amp; Faturação Consolidada</span>
+                <span class="mockup-mobile-label" data-i18n="mockup.perf.mobile">Faturação Consolidada</span>
                 <div class="mockup-chart-dots">
                   <div style="background:var(--blue)"></div>
                   <div style="background:rgba(30,16,66,0.12)"></div>
@@ -139,19 +140,28 @@
             </div>
             <div class="mockup-sales">
               <div class="mockup-sales-row">
-                <span class="sale-title" data-i18n="mockup.row1.label">Faturação Comercial · Série Certificada AT</span>
+                <span class="sale-title">
+                  <span class="mockup-desktop-label" data-i18n="mockup.row1.label">Faturação Comercial · Série Certificada AT</span>
+                  <span class="mockup-mobile-label" data-i18n="mockup.row1.label.mobile">Faturação Comercial</span>
+                </span>
                 <span class="sale-meta">
                   <span class="sale-badge sale-badge-green" data-i18n="mockup.row1.badge">Validada</span>
                 </span>
               </div>
               <div class="mockup-sales-row">
-                <span class="sale-title" data-i18n="mockup.row2.label">Tesouraria &amp; Compras · Conciliação Bancária</span>
+                <span class="sale-title">
+                  <span class="mockup-desktop-label" data-i18n="mockup.row2.label">Tesouraria &amp; Compras · Conciliação Bancária</span>
+                  <span class="mockup-mobile-label" data-i18n="mockup.row2.label.mobile">Tesouraria &amp; Compras</span>
+                </span>
                 <span class="sale-meta">
                   <span class="sale-badge sale-badge-purple" data-i18n="mockup.row2.badge">Sincronizado</span>
                 </span>
               </div>
               <div class="mockup-sales-row">
-                <span class="sale-title" data-i18n="mockup.row3.label">Ponto de Venda (POS) &amp; Restauração</span>
+                <span class="sale-title">
+                  <span class="mockup-desktop-label" data-i18n="mockup.row3.label">Ponto de Venda (POS) &amp; Restauração</span>
+                  <span class="mockup-mobile-label" data-i18n="mockup.row3.label.mobile">Ponto de Venda (POS)</span>
+                </span>
                 <span class="sale-meta">
                   <span class="sale-badge sale-badge-green" data-i18n="mockup.row3.badge">Operacional</span>
                 </span>
