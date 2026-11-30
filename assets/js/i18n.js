@@ -216,6 +216,7 @@ const t = {
     "planos.cap.label": "Capacidade Base",
     "planos.block.title": "Módulos Incluídos",
     "planos.btn.proposal": "Solicitar Proposta",
+    "planos.btn.subscribe": "Subscrever Agora",
     "planos.btn.demo": "Agendar Demonstração",
     "planos.btn.consultant": "Falar com Consultor",
     "planos.1.title": "Plano Essencial",
@@ -263,7 +264,8 @@ const t = {
     "modular.m7.desc": "Criação de formulários digitais internos e fluxos de solicitações com histórico.",
     "modular.m8.title": "Utilizador e Posto Adicional",
     "modular.m8.desc": "Credenciais de acesso extra e terminais adicionais para acompanhar o crescimento da equipa.",
-    "modular.btn.expansion": "Solicitar Expansão"
+    "modular.btn.expansion": "Solicitar Expansão",
+    "modular.btn.expand": "Expandir Agora"
   },
   en: {
     "nav.home": "Home", "nav.solutions": "Solutions", "nav.insights": "Insights",
@@ -482,6 +484,7 @@ const t = {
     "planos.cap.label": "Base Capacity",
     "planos.block.title": "Included Modules",
     "planos.btn.proposal": "Request Proposal",
+    "planos.btn.subscribe": "Subscribe Now",
     "planos.btn.demo": "Schedule Demo",
     "planos.btn.consultant": "Talk to Consultant",
     "planos.1.title": "Essential Plan",
@@ -529,7 +532,8 @@ const t = {
     "modular.m7.desc": "Creation of internal digital forms and request workflows with full history.",
     "modular.m8.title": "Additional User and Terminal",
     "modular.m8.desc": "Extra access credentials and additional terminals to scale with your growing team.",
-    "modular.btn.expansion": "Request Expansion"
+    "modular.btn.expansion": "Request Expansion",
+    "modular.btn.expand": "Expand Now"
   }
 };
 
