@@ -1186,6 +1186,7 @@ header {
 .cta-actions {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   gap: 1rem;
   align-items: stretch;
   width: 100%;
@@ -1193,10 +1194,10 @@ header {
 }
 
 .cta-actions > a {
-  flex: 1;
-  min-width: 0;
+  flex: 1 1 max-content;
   padding: 0.85rem 1rem;
   text-align: center;
+  white-space: nowrap;
 }
 
 .cta-badges {
