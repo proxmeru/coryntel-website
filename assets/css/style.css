@@ -408,6 +408,15 @@ header {
 }
 
 @media (max-width: 600px) {
+  #hero { padding: 110px 1.25rem 0; }
+  .hero-left, .hero-right { min-width: 0; }
+  .hero-tag {
+    width: fit-content;
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+  .hero-tag > span:last-child { min-width: 0; }
   .hero-stats { flex-direction: column; }
   .stat-divider { width: 80%; height: 1px; }
 }
@@ -1671,6 +1680,11 @@ header {
 @media (max-width: 900px) {
   .hero-inner { grid-template-columns: 1fr; }
   .hero-right { display: flex; }
+}
+
+@media (max-width: 600px) {
+  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .mockup-window, .mockup-window:hover { transform: none; }
 }
 
 /* HERO STATS BAR */
